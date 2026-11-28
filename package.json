@@ -1,0 +1,28 @@
+{
+  "name": "dsh-session-prefix-supplement",
+  "version": "1.0.5",
+  "description": "会话级固定前缀补充：把一本世界书的条目当作「长期偏好」库，按会话多选生效，固定注入系统提示前缀；独立侧边栏配置页，支持全局默认开启。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["tavernUi"]
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "lib/",
+    "README.md",
+    "docs/",
+    "LICENSE"
+  ],
+  "license": "MIT"
+}
